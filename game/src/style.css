@@ -1,0 +1,32 @@
+/* Aurora Courier page frame: a dusk hangar backdrop around the flight canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: radial-gradient(1200px 700px at 50% 18%, #274b73 0%, #12283f 55%, #081726 100%);
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  color: #eaf4ff;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+}
+#stage { width: min(1280px, 100%); }
+#sky {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 2px solid rgba(255, 209, 102, 0.55);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 6px rgba(10, 25, 40, 0.65);
+  background: #7ec8e3;
+}
+#helpbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  justify-content: center;
+  padding: 10px 6px 2px;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: #cfe6ff;
+}
+#helpbar b { color: #ffd166; font-weight: 700; }
